@@ -304,9 +304,11 @@ def main():
         (d / "index.html").write_text(page(p, hr, sorted(inside.get(p["id"], [])), p["id"] not in hidden_address), encoding="utf-8")
         urls.append(f"{SITE}/b/{slug(p['id'])}/")
     urls += write_hubs(places)
-    (ROOT / "sitemap.xml").write_text(
+    sm = ROOT / "sitemap.xml"
+    kept = [l for l in sm.read_text(encoding="utf-8").splitlines() if "/calendar/" in l] if sm.exists() else []
+    sm.write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-        "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+        "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "".join(l + "\n" for l in kept) + "</urlset>\n", encoding="utf-8")
     print(f"{len(urls)} pages, {len(hidden_address)} eparchy addresses left out")
 
 
