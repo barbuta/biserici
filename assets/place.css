@@ -22,3 +22,9 @@ a.button { display: block; text-align: center; padding: 14px; border-radius: 14p
 .note { color: var(--muted); font-size: 15px; margin-top: 20px; }
 footer { color: var(--muted); font-size: 14px; padding: 16px 8px; }
 footer a { color: var(--muted); }
+.crumbs { color: var(--muted); font-size: 14px; margin: 4px 0 0; }
+.crumbs a { color: var(--muted); }
+.list { padding-left: 20px; }
+.list li { padding: 4px 0; }
+.list a, .kicker a { color: var(--brand); }
+h2 { font-size: 20px; margin: 24px 0 4px; }

@@ -88,6 +88,116 @@ def strip_tags(s):
 
 e = html.escape
 
+COUNTRY = {"DE": "Germania", "IT": "Italia", "MD": "Republica Moldova", "US": "SUA", "RS": "Serbia", "FR": "Franța",
+           "AT": "Austria", "CA": "Canada", "ES": "Spania", "HU": "Ungaria", "GB": "Marea Britanie", "CH": "Elveția",
+           "PT": "Portugalia", "BE": "Belgia", "NL": "Olanda", "RU": "Rusia", "UA": "Ucraina", "TR": "Turcia",
+           "SE": "Suedia", "IE": "Irlanda", "GR": "Grecia", "NZ": "Noua Zeelandă", "BG": "Bulgaria", "DK": "Danemarca",
+           "LU": "Luxemburg", "AR": "Argentina", "VE": "Venezuela", "SI": "Slovenia", "MT": "Malta", "IS": "Islanda",
+           "BY": "Belarus", "BA": "Bosnia", "AL": "Albania", "PS": "Palestina"}
+HUB = "lacasuri"
+
+
+def region_of(p):
+    """(slug, label) of the hub a place belongs to: a county in Romania, a country elsewhere."""
+    if p["country_iso"] == "RO":
+        c = p["county"] or "Alte localități"
+        return "ro-" + slug(fold(c).replace(" ", "-")), c
+    iso = p["country_iso"] or "xx"
+    return "tara-" + iso.lower(), COUNTRY.get(iso, iso)
+
+
+def place_of(p):
+    return (p["town"] or p["city"] or "").strip()
+
+
+def hub_page(title, desc, path, crumbs, body):
+    depth = path.count("/") + 1
+    up = "../" * depth
+    trail = " › ".join(f'<a href="{href}">{e(t)}</a>' for t, href in crumbs)
+    return f"""<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{SITE}/{path}/">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<link rel="stylesheet" href="{up}assets/place.css">
+</head>
+<body>
+<main>
+<article class="card">
+<div class="kicker">{trail}</div>
+{body}
+<a class="button primary" href="{PLAY}">Descarcă aplicația Biserici și Mănăstiri (gratuită)</a>
+<p class="note">Harta tuturor lăcașurilor ortodoxe, calendarul zilei și pelerinaje, în aplicația Biserici și Mănăstiri.</p>
+</article>
+<footer>
+<p>Date: OpenStreetMap, Wikidata, Lista Monumentelor Istorice. Hărți și date © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).</p>
+<p><a href="{up}{HUB}/">Toate lăcașurile</a> · <a href="{up}privacy/">Confidențialitate</a></p>
+</footer>
+</main>
+</body>
+</html>
+"""
+
+
+def write_hubs(places):
+    """Crawlable index: all places > region > locality > church pages. Returns the hub URLs."""
+    tree = {}
+    for p in places:
+        if p["parent_id"]:
+            continue
+        rs, rl = region_of(p)
+        town = place_of(p) or "Alte localități"
+        tree.setdefault((rs, rl, p["country_iso"] == "RO"), {}).setdefault(slug(fold(town).replace(" ", "-")) or "x", (town, []))[1].append(p)
+    base = ROOT / HUB
+    if base.exists():
+        shutil.rmtree(base)
+    urls = [f"{SITE}/{HUB}/"]
+    top = {"ro": [], "world": []}
+    for (rs, rl, ro), towns in sorted(tree.items(), key=lambda kv: fold(kv[0][1])):
+        n = sum(len(v[1]) for v in towns.values())
+        top["ro" if ro else "world"].append((rs, rl, n))
+        items = []
+        for ts, (town, ps) in sorted(towns.items(), key=lambda kv: fold(kv[1][0])):
+            path = f"{HUB}/{rs}/{ts}"
+            items.append((town, ts, len(ps)))
+            rows = "".join(
+                f'<li><a href="../../../b/{slug(p["id"])}/">{e(p["name"] or KIND[p["type"]])}</a>'
+                f' <span class=muted>· {KIND[p["type"]].lower()}</span></li>'
+                for p in sorted(ps, key=lambda q: fold(q["name"] or "")))
+            d = ROOT / path
+            d.mkdir(parents=True, exist_ok=True)
+            where = f"{town}, {rl}" if town != "Alte localități" else rl
+            (d / "index.html").write_text(hub_page(
+                f"Biserici și mănăstiri ortodoxe în {where}",
+                f"{len(ps)} lăcașuri ortodoxe în {where}: biserici, mănăstiri și capele, cu hram și locul pe hartă.",
+                path, [("Toate lăcașurile", "../../"), (rl, "../")],
+                f"<h1>Biserici și mănăstiri ortodoxe în {e(where)}</h1><ul class=list>{rows}</ul>"), encoding="utf-8")
+            urls.append(f"{SITE}/{path}/")
+        rows = "".join(f'<li><a href="{ts}/">{e(t)}</a> <span class=muted>· {c}</span></li>' for t, ts, c in items)
+        d = base / rs
+        (d / "index.html").write_text(hub_page(
+            f"Biserici și mănăstiri ortodoxe din {rl}",
+            f"{n} biserici, mănăstiri și capele ortodoxe din {rl}, pe localități.",
+            f"{HUB}/{rs}", [("Toate lăcașurile", "../")],
+            f"<h1>Biserici și mănăstiri ortodoxe din {e(rl)}</h1><p>{n} lăcașuri, pe localități.</p><ul class=list>{rows}</ul>"), encoding="utf-8")
+        urls.append(f"{SITE}/{HUB}/{rs}/")
+    def block(title, entries):
+        return f"<h2>{title}</h2><ul class=list>" + "".join(
+            f'<li><a href="{rs}/">{e(rl)}</a> <span class=muted>· {n}</span></li>' for rs, rl, n in entries) + "</ul>"
+    total = sum(n for _, _, n in top["ro"] + top["world"])
+    (base / "index.html").write_text(hub_page(
+        "Biserici și mănăstiri ortodoxe din România și din diaspora",
+        f"{total} biserici, mănăstiri și capele ortodoxe din România, Basarabia și diaspora, pe județe și țări.",
+        HUB, [("Biserici și Mănăstiri", "../")],
+        f"<h1>Biserici și mănăstiri ortodoxe</h1><p>{total} lăcașuri din România, Basarabia și diaspora.</p>"
+        + block("În România, pe județe", top["ro"]) + block("În Basarabia și în afara țării", top["world"])), encoding="utf-8")
+    return urls
+
 
 def page(p, hramuri, inside, show_address):
     name = p["name"] or f"{KIND[p['type']]} – {p['town'] or p['city'] or ''}".strip(" –")
@@ -122,13 +232,22 @@ def page(p, hramuri, inside, show_address):
     if where:
         ld["address"] = {"@type": "PostalAddress", "addressLocality": p["town"] or p["city"], "addressRegion": p["county"], "addressCountry": p["country_iso"]}
     url = f"{SITE}/b/{slug(p['id'])}/"
+    town = place_of(p)
+    rs, rl = region_of(p)
+    crumb = ""
+    if town:
+        ts = slug(fold(town).replace(" ", "-")) or "x"
+        crumb = (f'<p class="crumbs"><a href="../../{HUB}/{rs}/">{e(rl)}</a> › '
+                 f'<a href="../../{HUB}/{rs}/{ts}/">{e(town)}</a></p>')
+    full_title = name if (not town or fold(town) in fold(name)) else f"{name}, {town}"
+    full_title += " · Biserici și Mănăstiri"
     app = "intent://loc/" + urllib.parse.quote(p["id"], safe="") + "#Intent;scheme=biserici;package=ro.infoortodox.app;S.browser_fallback_url=" + urllib.parse.quote(PLAY, safe="") + ";end"
     return f"""<!doctype html>
 <html lang="ro">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(name)} · Biserici</title>
+<title>{e(full_title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{e(name)}">
@@ -140,6 +259,7 @@ def page(p, hramuri, inside, show_address):
 <main>
 <article class="card">
 <div class="kicker">{KIND[p['type']]}</div>
+{crumb}
 <h1>{e(name)}</h1>
 {f'<p class="local">{e(p["name_local"])}</p>' if p["name_local"] and p["name_local"] != name else ''}
 {photo}
@@ -183,6 +303,7 @@ def main():
         hr = detect(patterns, p["dedication"], p["name"])
         (d / "index.html").write_text(page(p, hr, sorted(inside.get(p["id"], [])), p["id"] not in hidden_address), encoding="utf-8")
         urls.append(f"{SITE}/b/{slug(p['id'])}/")
+    urls += write_hubs(places)
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
