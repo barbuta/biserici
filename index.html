@@ -1,27 +1,287 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ro">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Biserici și Mănăstiri – harta bisericilor ortodoxe din România și diaspora</title>
-<meta name="description" content="Aplicație gratuită cu harta bisericilor și mănăstirilor ortodoxe din România, Basarabia și diaspora, calendarul zilei și pelerinaje.">
-<link rel="canonical" href="https://barbuta.github.io/biserici/">
-<link rel="stylesheet" href="assets/place.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biserici și Mănăstiri — Harta bisericilor ortodoxe, calendar și pelerinaje</title>
+  <meta name="description" content="Găsește biserica ortodoxă românească cea mai apropiată: 13.085 de lăcașuri în țară și 518 parohii în 33 țări, calendar ortodox cu dezlegări și 24 pelerinaje.">
+  <link rel="canonical" href="https://barbuta.github.io/biserici/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:site_name" content="Biserici și Mănăstiri">
+  <meta property="og:title" content="Biserici și Mănăstiri — Harta bisericilor ortodoxe, calendar și pelerinaje">
+  <meta property="og:description" content="Găsește biserica ortodoxă românească cea mai apropiată: 13.085 de lăcașuri în țară și 518 parohii în 33 țări, calendar ortodox cu dezlegări și 24 pelerinaje.">
+  <meta property="og:url" content="https://barbuta.github.io/biserici/">
+  <meta property="og:image" content="https://barbuta.github.io/biserici/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#7A2C1E">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Biserici și Mănăstiri", "operatingSystem": "Android", "applicationCategory": "TravelApplication", "inLanguage": "ro", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RON"}, "url": "https://barbuta.github.io/biserici/", "downloadUrl": "https://play.google.com/store/apps/details?id=ro.infoortodox.app", "description": "Harta a 13085 biserici și mănăstiri ortodoxe românești din țară și din 33 țări, calendar ortodox și 24 pelerinaje regionale."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Este aplicația gratuită și cere crearea unui cont?", "acceptedAnswer": {"@type": "Answer", "text": "Da, aplicația Biserici și Mănăstiri este gratuită pe Google Play și funcționează fără cont obligatoriu."}}, {"@type": "Question", "name": "Merge și fără internet la mănăstirile de munte?", "acceptedAnswer": {"@type": "Answer", "text": "Da. Lista celor 13085 de lăcașuri și calendarul sunt în telefon, iar harta zonei poate fi salvată dinainte pentru folosire fără semnal."}}]}</script>
 </head>
 <body>
-<main>
-<article class="card">
-<div class="kicker">Aplicație Android</div>
-<h1>Biserici și Mănăstiri</h1>
-<p>Harta bisericilor și mănăstirilor ortodoxe din România, Basarabia și diaspora, calendarul zilei și pelerinaje. Fără cont, gratuită.</p>
-<a class="button primary" href="https://play.google.com/store/apps/details?id=ro.infoortodox.app&referrer=utm_source%3Dweb_home">Descarcă din Google Play</a>
-<a class="button secondary" href="lacasuri/">Caută o biserică pe județe și localități</a>
-<a class="button secondary" href="calendar/">Calendar ortodox pe zile</a>
+  <a class="skip-link" href="#continut">Sari la conținut</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html">
+        <svg class="brand-pin" width="32" height="32" viewBox="16 14 76 78" fill="none" aria-hidden="true">
+  <defs><clipPath id="site-pin-clip"><circle cx="54" cy="45" r="21"/></clipPath></defs>
+  <path d="M54,88 C41,72.52 28,63.72 28,45 A26,26 0 0 1 80,45 C80,63.72 67,72.52 54,88 Z" fill="#FDF7EE" stroke="#7A2C1E" stroke-width="3.2"/>
+  <circle cx="54" cy="45" r="21" fill="#E3A72F"/>
+  <g clip-path="url(#site-pin-clip)">
+    <path d="M44.5,57 L44.5,46.5 L63.5,46.5 L63.5,57 Z M37.5,47.5 C42.12,46.9 44.5,43.65 46,40.5 L62,40.5 C63.5,43.65 65.88,46.9 70.5,47.5 Z M50.6,36.5 h6.8 v4.3 h-6.8 Z M49.4,36.9 C49.4,33.66 52.62,33.36 54,31 C55.38,33.36 58.6,33.66 58.6,36.9 Z M53.25,25.8 h1.5 v5.7 h-1.5 Z M51.4,27.26 h5.2 v1.5 h-5.2 Z M29,58 Q54,54 79,58 L79,75 L29,75 Z" fill="#7A2C1E"/>
+    <path d="M51.6,57.01 L51.6,52.9 A2.4,2.4 0 0 1 56.4,52.9 L56.4,57.01 Z M46.9,53 L46.9,50 A1.1,1.1 0 0 1 49.1,50 L49.1,53 Z M58.9,53 L58.9,50 A1.1,1.1 0 0 1 61.1,50 L61.1,53 Z M53.1,39.7 L53.1,38.7 A0.9,0.9 0 0 1 54.9,38.7 L54.9,39.7 Z" fill="#E3A72F"/>
+  </g>
+</svg>
+        <span>Biserici și Mănăstiri</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigare principală">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <span>Meniu</span>
+        </button>
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html" aria-current="page">Acasă</a></li><li><a href="diaspora/">Diaspora</a></li><li><a href="pelerinaje/">Pelerinaje</a></li><li><a href="manastiri/">Mănăstiri</a></li><li><a href="calendar/">Calendar</a></li><li><a class="nav-cta" href="https://play.google.com/store/apps/details?id=ro.infoortodox.app&referrer=utm_source%3Dsite%26utm_medium%3Dnav" rel="noopener">Descarcă aplicația</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="continut">
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Aplicație gratuită pentru Android</span>
+          <h1>Biserica ortodoxă cea mai apropiată, oriunde te afli</h1>
+          <p class="hero-lead">
+            Găsești imediat pe hartă biserici, mănăstiri și schituri ale Bisericii Ortodoxe Române — cu distanța, hramul, telefonul parohiei, traseul până la ele, calendarul zilei și pelerinaje care merg și fără internet.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://play.google.com/store/apps/details?id=ro.infoortodox.app&referrer=utm_source%3Dsite%26utm_medium%3Dhero" rel="noopener">Descarcă pe Google Play</a>
+            <a class="btn-secondary" href="diaspora/">Parohii din diaspora (33 țări)</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>13.085</dt>
+              <dd>lăcașuri ortodoxe pe hartă</dd>
+            </div>
+            <div>
+              <dt>518</dt>
+              <dd>parohii românești în 33 țări</dd>
+            </div>
+            <div>
+              <dt>24</dt>
+              <dd>pelerinaje regionale gata așezate</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="phone-stage">
+          <div class="phone-frame">
+  <picture>
+    <source srcset="assets/hero-harta.webp" type="image/webp">
+    <img src="assets/hero-harta.png" alt="Ecranul principal al aplicației Biserici și Mănăstiri, cu harta și biserica cea mai apropiată" width="540" height="960" fetchpriority="high">
+  </picture>
+</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Un ajutor liniștit, făcut pentru toate vârstele</h2>
+            <p class="section-sub">Fără cont obligatoriu, fără meniu complicat, cu litere mari și clare. Locația ta rămâne doar în telefon.</p>
+          </div>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <h3>Harta, hramul și traseul</h3>
+            <p>La deschidere vezi lăcașul cel mai apropiat, telefonul parohiei și hramul. Cu o atingere pornești drumul în aplicația ta de hărți.</p>
+            <div class="pillar-shot">
+              <div class="phone-frame">
+  <picture>
+    <source srcset="assets/screen-fisa.webp" type="image/webp">
+    <img src="assets/screen-fisa.png" alt="Fișa Catedralei Mitropolitane din Iași cu hramul și butoanele de acțiune" width="540" height="960" loading="lazy">
+  </picture>
+</div>
+            </div>
+          </article>
+          <article class="pillar-card">
+            <h3>Calendar și dezlegări</h3>
+            <p>Vezi dintr-o privire sărbătorile cu cruce roșie, rânduiala postului, zilele cu dezlegare la pește și trimiți urări curate pe WhatsApp.</p>
+            <div class="pillar-shot">
+              <div class="phone-frame">
+  <picture>
+    <source srcset="assets/screen-calendar.webp" type="image/webp">
+    <img src="assets/screen-calendar.png" alt="Calendarul ortodox cu sărbători și dezlegări la pește" width="540" height="960" loading="lazy">
+  </picture>
+</div>
+            </div>
+          </article>
+          <article class="pillar-card">
+            <h3>Pelerinaje fără semnal</h3>
+            <p>Alegi din 24 trasee regionale gata așezate pe opriri, salvezi harta zonei acasă și bifezi în jurnal locurile pe unde ai trecut.</p>
+            <div class="pillar-shot">
+              <div class="phone-frame">
+  <picture>
+    <source srcset="assets/screen-pelerinaj.webp" type="image/webp">
+    <img src="assets/screen-pelerinaj.png" alt="Traseu de pelerinaj Mănăstirile pictate din Bucovina" width="540" height="960" loading="lazy">
+  </picture>
+</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt deferred-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Biserici ortodoxe românești în diaspora</h2>
+            <p class="section-sub">518 de parohii și mănăstiri românești în 33 de țări, cu numele în română, adresă, telefon și traseul direct pe hartă.</p>
+          </div>
+          <a class="btn-secondary" href="diaspora/">Vezi toate cele 33 țări</a>
+        </div>
+        <div class="chip-grid">
+          <a class="dir-chip" href="diaspora/germania/"><span>Germania</span><span class="dir-count">122</span></a><a class="dir-chip" href="diaspora/italia/"><span>Italia</span><span class="dir-count">99</span></a><a class="dir-chip" href="diaspora/statele-unite-ale-americii/"><span>Statele Unite ale Americii</span><span class="dir-count">55</span></a><a class="dir-chip" href="diaspora/franta/"><span>Franța</span><span class="dir-count">34</span></a><a class="dir-chip" href="diaspora/serbia/"><span>Serbia</span><span class="dir-count">34</span></a><a class="dir-chip" href="diaspora/austria/"><span>Austria</span><span class="dir-count">32</span></a><a class="dir-chip" href="diaspora/canada/"><span>Canada</span><span class="dir-count">20</span></a><a class="dir-chip" href="diaspora/spania/"><span>Spania</span><span class="dir-count">17</span></a><a class="dir-chip" href="diaspora/ungaria/"><span>Ungaria</span><span class="dir-count">16</span></a><a class="dir-chip" href="diaspora/elvetia/"><span>Elveția</span><span class="dir-count">14</span></a><a class="dir-chip" href="diaspora/marea-britanie/"><span>Marea Britanie</span><span class="dir-count">14</span></a><a class="dir-chip" href="diaspora/portugalia/"><span>Portugalia</span><span class="dir-count">12</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section deferred-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Trasee de pelerinaj recomandate</h2>
+            <p class="section-sub">Opriri așezate cu grijă în Bucovina, Maramureș, Neamț, Oltenia, Ardeal și Dobrogea.</p>
+          </div>
+          <a class="btn-secondary" href="pelerinaje/">Toate cele 24 pelerinaje</a>
+        </div>
+        <div class="card-grid">
+          <article class="info-card">
+  <div class="meta-row"><span class="badge">8 opriri</span></div>
+  <h3><a href="pelerinaje/bucovina/">Mănăstirile pictate din Bucovina</a></h3>
+  <p class="card-detail">Opt locuri ale lui Ștefan cel Mare și ale urmașilor lui. Voroneț (1488) are mormântul Sfântului Daniil Sihastrul. Humor (1530) și Moldovița (1532), ctitorii ale lui Petru Rareș, au frescele pe pereții din afară, la fel Sucevița, a Movileștilor. Probota, Arbore, Voroneț, Humor, Moldovița și Sucevița sunt în patrimoniul UNESCO.</p>
+  <div class="card-actions"><a href="pelerinaje/bucovina/">Vezi opririle traseului</a></div>
+</article><article class="info-card">
+  <div class="meta-row"><span class="badge">6 opriri</span></div>
+  <h3><a href="pelerinaje/maramures/">Bisericile de lemn din Maramureș</a></h3>
+  <p class="card-detail">Turle înalte de șindrilă și pictură naivă pe lemn: șase biserici ortodoxe din patrimoniul UNESCO.</p>
+  <div class="card-actions"><a href="pelerinaje/maramures/">Vezi opririle traseului</a></div>
+</article><article class="info-card">
+  <div class="meta-row"><span class="badge">9 opriri</span></div>
+  <h3><a href="pelerinaje/neamt/">Mănăstirile Neamțului</a></h3>
+  <p class="card-detail">Cel mai bogat ținut de mănăstiri din țară. Neamț a fost terminată în 1497, sub Ștefan cel Mare. Agapia (1641–1643), ctitoria hatmanului Gavriil Coci, are în biserică pictura lui Nicolae Grigorescu, iar hramul ei, Sfinții Voievozi, e pe 8 noiembrie. Mai sunt Secu, Sihăstria, Sihla, Văratec, Pângărați, Bistrița și Horaița.</p>
+  <div class="card-actions"><a href="pelerinaje/neamt/">Vezi opririle traseului</a></div>
+</article><article class="info-card">
+  <div class="meta-row"><span class="badge">9 opriri</span></div>
+  <h3><a href="pelerinaje/oltenia/">Oltenia de sub munte</a></h3>
+  <p class="card-detail">De la Hurezi, ctitoria lui Constantin Brâncoveanu din 1690, în patrimoniul UNESCO din 1993, spre Bistrița, Arnota, Polovragi, Govora, Tismana și Lainici. Cozia, ridicată de Mircea cel Bătrân în 1387–1391, are în biserica mare mormântul voievodului și hramul Sfânta Treime.</p>
+  <div class="card-actions"><a href="pelerinaje/oltenia/">Vezi opririle traseului</a></div>
+</article><article class="info-card">
+  <div class="meta-row"><span class="badge">8 opriri</span></div>
+  <h3><a href="pelerinaje/bucuresti/">Bucureștiul vechi</a></h3>
+  <p class="card-detail">Mănăstiri ale Capitalei și din jur. Stavropoleos (1724) păstrează cel mai mare fond de cărți de muzică bizantină din țară. Antim (1713–1715) a fost mutată din loc pe vremea comunistă, ca să nu fie dărâmată. Cernica (1608) are un cimitir cu mari personalități. Căldărușani e ctitoria lui Matei Basarab (1638); la Snagov se vede piatra de mormânt a lui Vlad Țepeș.</p>
+  <div class="card-actions"><a href="pelerinaje/bucuresti/">Vezi opririle traseului</a></div>
+</article><article class="info-card">
+  <div class="meta-row"><span class="badge">6 opriri</span></div>
+  <h3><a href="pelerinaje/ardeal/">Ardealul ortodox</a></h3>
+  <p class="card-detail">Locuri de pelerinaj din Transilvania. La Prislop e mormântul părintelui Arsenie Boca. Rohia, sfințită în 1926, e locul unde a trăit ca monah scriitorul Nicolae Steinhardt (1980–1989). Nicula, pomenită din 1552, are o icoană a Maicii Domnului pictată în 1681; de 15 August vin aici mii de pelerini. Mai sunt Sâmbăta de Sus, Râmeț și Lupșa.</p>
+  <div class="card-actions"><a href="pelerinaje/ardeal/">Vezi opririle traseului</a></div>
 </article>
-<footer>
-<p>Hărți și date © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).</p>
-<p><a href="privacy/">Confidențialitate</a></p>
-</footer>
-</main>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt deferred-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Mănăstiri, schituri și catedrale pe județe</h2>
+            <p class="section-sub">890 de mănăstiri, schituri și catedrale din România, grupate pe județe cu hram și cod de monument istoric.</p>
+          </div>
+          <a class="btn-secondary" href="manastiri/">Vezi toate județele</a>
+        </div>
+        <div class="chip-grid">
+          <a class="dir-chip" href="manastiri/suceava/"><span>Suceava</span><span class="dir-count">70</span></a><a class="dir-chip" href="manastiri/neamt/"><span>Neamț</span><span class="dir-count">63</span></a><a class="dir-chip" href="manastiri/valcea/"><span>Vâlcea</span><span class="dir-count">47</span></a><a class="dir-chip" href="manastiri/constanta/"><span>Constanța</span><span class="dir-count">39</span></a><a class="dir-chip" href="manastiri/alba/"><span>Alba</span><span class="dir-count">37</span></a><a class="dir-chip" href="manastiri/bacau/"><span>Bacău</span><span class="dir-count">37</span></a><a class="dir-chip" href="manastiri/arges/"><span>Argeș</span><span class="dir-count">33</span></a><a class="dir-chip" href="manastiri/iasi/"><span>Iași</span><span class="dir-count">29</span></a><a class="dir-chip" href="manastiri/hunedoara/"><span>Hunedoara</span><span class="dir-count">27</span></a><a class="dir-chip" href="manastiri/maramures/"><span>Maramureș</span><span class="dir-count">27</span></a><a class="dir-chip" href="manastiri/vrancea/"><span>Vrancea</span><span class="dir-count">27</span></a><a class="dir-chip" href="manastiri/prahova/"><span>Prahova</span><span class="dir-count">26</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section deferred-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="faq-title">Întrebări frecvente</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>Este aplicația gratuită și cere crearea unui cont?</summary>
+            <p>Da, aplicația „Biserici și Mănăstiri” este gratuită pe Google Play și funcționează fără cont obligatoriu. O instalezi și vezi imediat bisericile din jurul tău.</p>
+          </details>
+          <details name="faq">
+            <summary>Merge și fără internet la mănăstirile de munte?</summary>
+            <p>Da. Lista tuturor celor 13.085 de lăcașuri și calendarul sunt în telefon, iar din aplicație poți salva dinainte harta zonei în care mergi ca să o folosești fără semnal.</p>
+          </details>
+          <details name="faq">
+            <summary>Ce se întâmplă cu locația mea?</summary>
+            <p>Locația rămâne strict în telefon, doar pentru a calcula distanța până la bisericile apropiate și hramurile din zonă. Nu este trimisă la niciun server.</p>
+          </details>
+          <details name="faq">
+            <summary>Pot corecta un telefon sau propune o biserică lipsă?</summary>
+            <p>Da, direct din aplicație, fără cont. Fiecare propunere sau fotografie este verificată înainte să apară pentru ceilalți utilizatori.</p>
+          </details>
+        </div>
+
+        <section class="cta-band">
+  <h2>Ai biserica aproape, oriunde te poartă drumul</h2>
+  <p>Instalează gratuit aplicația Biserici și Mănăstiri pe Android — în limba română, fără cont obligatoriu.</p>
+  <a class="btn-primary" href="https://play.google.com/store/apps/details?id=ro.infoortodox.app&referrer=utm_source%3Dsite%26utm_medium%3Dhome_bottom" rel="noopener">Descarcă gratuit pe Google Play</a>
+</section>
+      </div>
+    </section>
+    
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="site-logo" href="index.html">
+          <svg class="brand-pin" width="32" height="32" viewBox="16 14 76 78" fill="none" aria-hidden="true">
+  <defs><clipPath id="site-pin-clip"><circle cx="54" cy="45" r="21"/></clipPath></defs>
+  <path d="M54,88 C41,72.52 28,63.72 28,45 A26,26 0 0 1 80,45 C80,63.72 67,72.52 54,88 Z" fill="#FDF7EE" stroke="#7A2C1E" stroke-width="3.2"/>
+  <circle cx="54" cy="45" r="21" fill="#E3A72F"/>
+  <g clip-path="url(#site-pin-clip)">
+    <path d="M44.5,57 L44.5,46.5 L63.5,46.5 L63.5,57 Z M37.5,47.5 C42.12,46.9 44.5,43.65 46,40.5 L62,40.5 C63.5,43.65 65.88,46.9 70.5,47.5 Z M50.6,36.5 h6.8 v4.3 h-6.8 Z M49.4,36.9 C49.4,33.66 52.62,33.36 54,31 C55.38,33.36 58.6,33.66 58.6,36.9 Z M53.25,25.8 h1.5 v5.7 h-1.5 Z M51.4,27.26 h5.2 v1.5 h-5.2 Z M29,58 Q54,54 79,58 L79,75 L29,75 Z" fill="#7A2C1E"/>
+    <path d="M51.6,57.01 L51.6,52.9 A2.4,2.4 0 0 1 56.4,52.9 L56.4,57.01 Z M46.9,53 L46.9,50 A1.1,1.1 0 0 1 49.1,50 L49.1,53 Z M58.9,53 L58.9,50 A1.1,1.1 0 0 1 61.1,50 L61.1,53 Z M53.1,39.7 L53.1,38.7 A0.9,0.9 0 0 1 54.9,38.7 L54.9,39.7 Z" fill="#E3A72F"/>
+  </g>
+</svg>
+          <span>Biserici și Mănăstiri</span>
+        </a>
+        <ul class="footer-links">
+          <li><a href="diaspora/">Diaspora</a></li>
+          <li><a href="pelerinaje/">Pelerinaje</a></li>
+          <li><a href="manastiri/">Mănăstiri</a></li>
+          <li><a href="calendar/">Calendar ortodox</a></li>
+          <li><a href="lacasuri/">Toate lăcașurile</a></li>
+          <li><a href="privacy/">Confidențialitate</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=ro.infoortodox.app&referrer=utm_source%3Dsite%26utm_medium%3Dfooter" rel="noopener">Google Play</a></li>
+        </ul>
+      </div>
+      <div class="footer-legal">
+        <p><strong>Date deschise:</strong> harta și informațiile despre lăcașuri provin din surse deschise și publice: © OpenStreetMap contributors (ODbL), Wikidata (CC0), Wikimedia Commons, Overture Maps, Foursquare Open Source Places și paginile publice ale parohiilor și eparhiilor.</p>
+        <p><strong>Aplicație independentă:</strong> „Biserici și Mănăstiri” este o aplicație independentă. Nu este realizată, aprobată sau susținută de Patriarhia Română, de nicio eparhie, parohie sau mănăstire. Programul slujbelor se poate schimba — verifică telefonic la parohie înainte de plecare.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/site.js" defer></script>
 </body>
 </html>

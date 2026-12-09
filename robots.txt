@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://barbuta.github.io/biserici/sitemap.xml
