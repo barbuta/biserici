@@ -1,3 +1,93 @@
 User-agent: *
 Allow: /
-Sitemap: https://barbuta.github.io/biserici/sitemap.xml
+Disallow: /loc/
+Disallow: /traseu/
+Disallow: /play/
+Disallow: /app/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+User-agent: YouBot
+Allow: /
+Disallow: /loc/
+Disallow: /traseu/
+
+Sitemap: https://bisericisimanastiri.ro/sitemap.xml

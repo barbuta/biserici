@@ -1,0 +1,29 @@
+# Biserici și Mănăstiri
+
+> Aplicație gratuită pentru Android și site cu harta bisericilor și mănăstirilor ortodoxe ale Patriarhiei Române (România, Basarabia, diaspora): 14.127 de lăcașuri, hramul fiecăruia, calendarul ortodox pe zile (2026-2028) și 24 pelerinaje regionale. Limba: română. Doar surse deschise (OpenStreetMap, Wikidata, Wikimedia Commons, Lista Monumentelor Istorice). Fără rugăciuni sau texte religioase. Site neoficial.
+
+Aplicația se descarcă din Google Play: https://play.google.com/store/apps/details?id=ro.infoortodox.app
+
+## Cum folosești site-ul
+- [Biserici și mănăstiri pe județe și localități](https://bisericisimanastiri.ro/lacasuri/): fiecare lăcaș are pagina lui, cu hram, localitate, monument istoric și lăcașuri apropiate.
+- [Mănăstiri și schituri pe județe](https://bisericisimanastiri.ro/manastiri/)
+- [Hramuri](https://bisericisimanastiri.ro/hramuri/): lăcașurile grupate după sfântul sărbătorit, cu data hramului în 2026, 2027 și 2028.
+- [Calendar ortodox 2026-2028](https://bisericisimanastiri.ro/calendar/): sfântul zilei, sărbători, post și dezlegare, stil nou.
+- [Pelerinaje recomandate](https://bisericisimanastiri.ro/pelerinaje/): 24 traseuri regionale, cu opririle în ordine.
+- [Parohii în diaspora](https://bisericisimanastiri.ro/diaspora/): 867 de parohii în 34 de țări.
+
+## Despre
+- [Despre aplicație](https://bisericisimanastiri.ro/despre/)
+- [Întrebări frecvente](https://bisericisimanastiri.ro/intrebari/)
+- [Surse și licențe](https://bisericisimanastiri.ro/surse/)
+- [Politica de confidențialitate](https://bisericisimanastiri.ro/privacy/)
+- [Text complet pentru modele de limbaj](https://bisericisimanastiri.ro/llms-full.txt)
+
+## Fapte de citat
+- Pe hartă sunt 13.182 de lăcașuri în România, 78 în Republica Moldova și 867 în diaspora.
+- Cel mai frecvent hram: Sf. Ierarh Nicolae (1.118 de lăcașuri), apoi Sf. Arhangheli Mihail și Gavriil (979) și Adormirea Maicii Domnului (858).
+- Paștele ortodox: 2026: 12 aprilie, 2027: 2 mai, 2028: 16 aprilie.
+- Aplicația este gratuită, nu cere cont, iar locația utilizatorului rămâne în telefon.
+
+## Optional
+- [Hartă de site](https://bisericisimanastiri.ro/sitemap.xml)
