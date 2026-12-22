@@ -1,0 +1,195 @@
+# Biserici și Mănăstiri
+
+> Aplicație gratuită pentru Android și site cu harta bisericilor și mănăstirilor ortodoxe ale Patriarhiei Române (România, Basarabia, diaspora): 14.127 de lăcașuri, hramul fiecăruia, calendarul ortodox pe zile (2026-2028) și 24 pelerinaje regionale. Limba: română. Doar surse deschise (OpenStreetMap, Wikidata, Wikimedia Commons, Lista Monumentelor Istorice). Fără rugăciuni sau texte religioase. Site neoficial.
+
+Aplicația se descarcă din Google Play: https://play.google.com/store/apps/details?id=ro.infoortodox.app
+
+## Întrebări frecvente
+### Ce este aplicația Biserici și Mănăstiri?
+Este o aplicație gratuită pentru Android care arată pe hartă bisericile și mănăstirile ortodoxe ale Patriarhiei Române, din România, din Basarabia și din diaspora. Pe lângă hartă, are calendarul zilei, hramurile și pelerinaje pregătite pe regiuni.
+
+### Cât costă și trebuie să-mi fac cont?
+Aplicația este gratuită și nu cere cont. O descarci din Google Play.
+
+### Câte biserici și mănăstiri sunt pe hartă?
+14.581 de lăcașuri: 13.182 în România, 78 în Republica Moldova și 867 în diaspora, în 34 de țări. Lista crește cu fiecare versiune, după ce sunt verificate noile locuri.
+
+### Merge și fără internet, la mănăstirile de munte?
+Da. Lista lăcașurilor și calendarul sunt în telefon, iar harta zonei poate fi salvată dinainte, ca să o ai și fără semnal.
+
+### Ce este hramul unei biserici și cum îl aflu?
+Hramul este sărbătoarea sfântului sau a praznicului după care poartă numele biserica. Îl vezi pe fișa fiecărui lăcaș, în aplicație și pe acest site, împreună cu ziua în care se prăznuiește.
+
+### Locația mea este trimisă undeva?
+Nu. Locația rămâne în telefon și este folosită doar ca să arate lăcașurile din jurul tău. Detalii în politica de confidențialitate.
+
+### De unde sunt datele?
+Din surse deschise și publice: OpenStreetMap, Wikidata, Wikimedia Commons, Lista Monumentelor Istorice și site-urile publice ale parohiilor și eparhiilor. Lista completă, cu licențe, este pe pagina Surse și licențe.
+
+### Cum corectez o greșeală sau adaug o biserică lipsă?
+Din aplicație: pe fișa lăcașului alegi „Propune o corectură”, iar pentru un loc care lipsește alegi „Lipsește o biserică?”. Sugestiile sunt verificate înainte să apară.
+
+### Sunt incluse și alte biserici decât cele ale Patriarhiei Române?
+Nu. Pe hartă sunt doar lăcașurile Bisericii Ortodoxe Române (Patriarhia Română): în țară, în Basarabia și în diaspora.
+
+### Aplicația conține rugăciuni sau texte religioase?
+Nu. Aplicația este un ajutor practic: harta, fișa lăcașului și calendarul. Nu are rugăciuni, texte biblice sau vieți de sfinți.
+
+### Există și pentru iPhone?
+Deocamdată doar pentru Android, în Google Play.
+
+## Pelerinaje recomandate
+### Mănăstirile pictate din Bucovina (https://bisericisimanastiri.ro/pelerinaje/bucovina/)
+Opt locuri ale lui Ștefan cel Mare și ale urmașilor lui. Voroneț (1488) are mormântul Sfântului Daniil Sihastrul. Humor (1530) și Moldovița (1532), ctitorii ale lui Petru Rareș, au frescele pe pereții din afară, la fel Sucevița, a Movileștilor. Probota, Arbore, Voroneț, Humor, Moldovița și Sucevița sunt în patrimoniul UNESCO.
+Opriri: Mănăstirea Voroneț, Mănăstirea Humor, Mănăstirea Moldovița, Mănăstirea Sucevița, Biserica Arbore - Tăierea Capului Sfântul Ioan Botezătorul, Mănăstirea Pătrăuți, Mănăstirea Probota, Mănăstirea Sfântul Ioan cel Nou.
+
+### Bisericile de lemn din Maramureș (https://bisericisimanastiri.ro/pelerinaje/maramures/)
+Șase biserici de lemn din Maramureș intrate în patrimoniul UNESCO în 1999, cu turle înalte de șindrilă și pictură pe lemn. Budești Josani datează din 1643, Ieud-Deal din secolul al XVII-lea, Poienile Izei din 1700, Bârsana din 1720, Desești din 1770 și Plopiș din 1798.
+Opriri: Biserica de lemn veche din Bârsana, Biserica de lemn din Budești Josani, Biserica Sfânta Paraschiva, Biserica din Ieud - Deal, Biserica de lemn din Plopiș, Biserica de Lemn din Poienile Izei.
+
+### Mănăstirile Neamțului (https://bisericisimanastiri.ro/pelerinaje/neamt/)
+Cel mai bogat ținut de mănăstiri din țară. Neamț a fost terminată în 1497, sub Ștefan cel Mare. Agapia (1641–1643), ctitoria hatmanului Gavriil Coci, are în biserică pictura lui Nicolae Grigorescu, iar hramul ei, Sfinții Voievozi, e pe 8 noiembrie. Mai sunt Secu, Sihăstria, Sihla, Văratec, Pângărați, Bistrița și Horaița.
+Opriri: Mănăstirea Neamț, Mănăstirea Secu, Mănăstirea Sihăstria, Mănăstirea Sihla, Mănăstirea Agapia, Biserica Adormirea Maicii Domnului - Mănăstirea Văratec, Mănăstirea Bistrița, Mănăstirea Pângărați, Mănăstirea Horaița.
+
+### Oltenia de sub munte (https://bisericisimanastiri.ro/pelerinaje/oltenia/)
+De la Hurezi, ctitoria lui Constantin Brâncoveanu din 1690, în patrimoniul UNESCO din 1993, spre Bistrița, Arnota, Polovragi, Govora, Tismana și Lainici. Cozia, ridicată de Mircea cel Bătrân în 1387–1391, are în biserica mare mormântul voievodului și hramul Sfânta Treime.
+Opriri: Mănăstirea Hurezi, Mănăstirea Bistrița - Vâlcea, Mănăstirea Arnota, Mănăstirea Polovragi, Mănăstirea Ortodoxă „Cozia”, Mănăstirea Govora, Mănăstirea Dintr-un Lemn, Mănăstirea Tismana, Mănăstirea Lainici.
+
+### Bucureștiul vechi (https://bisericisimanastiri.ro/pelerinaje/bucuresti/)
+Mănăstiri ale Capitalei și din jur. Stavropoleos (1724) păstrează cel mai mare fond de cărți de muzică bizantină din țară. Antim (1713–1715) a fost mutată din loc pe vremea comunistă, ca să nu fie dărâmată. Cernica (1608) are un cimitir cu mari personalități. Căldărușani e ctitoria lui Matei Basarab (1638); la Snagov se vede piatra de mormânt a lui Vlad Țepeș.
+Opriri: Mănăstirea „Stavropoleos”, Mănăstirea Antim, Mănăstirea Radu Vodă, Mănăstirea Mihai Vodă, Mănăstirea Plumbuita, Mănăstirea Cernica, Mănăstirea Căldărușani, Mănăstirea Snagov.
+
+### Ardealul ortodox (https://bisericisimanastiri.ro/pelerinaje/ardeal/)
+Locuri de pelerinaj din Transilvania. La Prislop e mormântul părintelui Arsenie Boca. Rohia, sfințită în 1926, e locul unde a trăit ca monah scriitorul Nicolae Steinhardt (1980–1989). Nicula, pomenită din 1552, are o icoană a Maicii Domnului pictată în 1681; de 15 August vin aici mii de pelerini. Mai sunt Sâmbăta de Sus, Râmeț și Lupșa.
+Opriri: Mănăstirea Prislop, Biserica Mănăstirii Brâncoveanu - Sâmbăta de Sus, Mănăstirea Rohia, Mănăstirea Nicula, Mănăstirea Râmeț, Mănăstirea Înălțarea Sfintei Cruci - Lupșa.
+
+### Dobrogea Sfântului Andrei (https://bisericisimanastiri.ro/pelerinaje/dobrogea/)
+Pe urmele Sfântului Andrei, apostolul românilor. La Peștera Sfântului Andrei vin mulți pelerini în ziua de 30 noiembrie, iar la Dervent se face procesiune de Izvorul Tămăduirii. Sunt și mănăstirile Celic-Dere, Cocoș, Saon și Sfânta Maria din Techirghiol.
+Opriri: Mănăstirea Peștera Sfântul Andrei, Mănăstirea Dervent, Mănăstirea Celic-Dere, Mănăstirea Cocoș, Mănăstirea Saon, Mănăstirea Sfânta Maria - Techirghiol.
+
+### Iașii vechi (https://bisericisimanastiri.ro/pelerinaje/iasi/)
+Iașii în opt popasuri. Catedrala Mitropolitană are moaștele Sfintei Cuvioase Parascheva, la care vin mii de oameni în jurul zilei de 14 octombrie. Trei Ierarhi (1637–1639), ctitoria lui Vasile Lupu, are în biserică mormintele lui Dimitrie Cantemir și Alexandru Ioan Cuza. Golia are un turn de 30 de metri și muzeul Ion Creangă. Urmează Galata, Cetățuia, Frumoasa, Hlincea și Bucium.
+Opriri: Catedrala Mitropolitană din Iași, Mănăstirea Golia, Mănăstirea Ortodoxă „Sfinții Trei Ierarhi”, Mănăstirea Galata, Mănăstirea Cetățuia, Mănăstirea Frumoasa, Mănăstirea Hlincea, Mănăstirea Bucium.
+
+### Nordul Moldovei: Putna, Dragomirna, Botoșani (https://bisericisimanastiri.ro/pelerinaje/nordul-moldovei/)
+Putna, începută în 1466 de Ștefan cel Mare, are mormântul lui Ștefan și al familiei lui. Dragomirna (1602–1609), ctitoria mitropolitului Anastasie Crimca, păstrează în pronaos racla cu moaștele Sfântului Iacob Persul. Pe drum sunt Bogdana, Pătrăuți, Agafton, Popăuți, Coșula și Vorona.
+Opriri: Mănăstirea Putna, Mănăstirea Bogdana, Mănăstirea Pătrăuți, Mănăstirea Dragomirna, Mănăstirea Agafton, Mănăstirea Popăuți, Mănăstirea Coșula, Mănăstirea Vorona.
+
+### De la Slatina la Tazlău (https://bisericisimanastiri.ro/pelerinaje/ceahlau-tazlau/)
+Mănăstiri între Slatina, Ceahlău și Tazlău. Durău, sub Ceahlău, are biserica ridicată în 1832–1835 și pictată în 1936–1937 de Nicolae Tonitza; hramul ei, Buna Vestire, e pe 25 martie. În cale sunt Slatina, Râșca, Petru Vodă, Almaș, Nechit și Tazlău.
+Opriri: Mănăstirea Slatina, Mănăstirea Râșca, Mănăstirea Petru Vodă, Mănăstirea Durău, Mănăstirea Almaș, Mănăstirea Nechit, Mănăstirea Tazlău.
+
+### Mănăstirile Vrancei (https://bisericisimanastiri.ro/pelerinaje/vrancea/)
+Mănăstiri vrâncene, printre dealuri și vii. Dălhăuți, mănăstire de maici din 1625, păstrează o icoană a Maicii Domnului socotită făcătoare de minuni, iar hramul ei e Izvorul Tămăduirii. Mai sunt Brazi, Buluc, Cotești, Vărzărești, Recea și Rogozu.
+Opriri: Mănăstirea Brazi, Mănăstirea Buluc, Mănăstirea Dălhăuți, Mănăstirea Cotești, Mănăstirea Vărzărești, Mănăstirea Recea, Mănăstirea Rogozu.
+
+### Mănăstirile din Munții Buzăului (https://bisericisimanastiri.ro/pelerinaje/buzau/)
+Mănăstiri de munte și de deal, în jurul Buzăului. Ciolanu e pomenită într-un document din 1600; biserica mare (1823–1828) are hramul Sfinții Apostoli Petru și Pavel, iar lângă mănăstire e Tabăra de Sculptură Măgura. Mai sunt Cheia, Suzana, Cârnu, Rătești, Găvanu și Poiana Mărului.
+Opriri: Mănăstirea Cheia, Mănăstirea Suzana, Mănăstirea Cârnu, Mănăstirea Ciolanu, Mănăstirea Rătești, Mănăstirea Găvanu, Mănăstirea Poiana Mărului.
+
+### La sud de București (https://bisericisimanastiri.ro/pelerinaje/sud-bucuresti/)
+Mănăstiri la sud de Capitală. Comana a fost întemeiată în 1461 de Vlad Țepeș, ca mănăstire-cetate, și reconstruită în 1589 de Radu Șerban. Pe drum sunt Țigănești, Sitaru, Pasărea, Plătărești, Negoești și schitul Mironești.
+Opriri: Mănăstirea Țigănești, Mănăstirea Sfântul Nicolae Sitaru, Mănăstirea Pasărea, Mănăstirea Plătărești, Mănăstirea Negoiești, Schitul Mironești, Mănăstirea Comana.
+
+### Târgoviște, cetatea de scaun (https://bisericisimanastiri.ro/pelerinaje/targoviste/)
+Fosta cetate de scaun a Țării Românești. Dealu, ridicată de Radu cel Mare între 1499 și 1501, cu hramul Sfântul Nicolae, are în pridvor mormintele mai multor domnitori, iar tradiția spune că aici e și capul lui Mihai Viteazul. Mai sunt Catedrala Mitropolitană, Stelea, Viforâta, Nucet, Turnu și Ghighiu.
+Opriri: Catedrala Mitropolitană Înălțarea Domnului, Mănăstirea Stelea, Mănăstirea Dealu, Mănăstirea Viforâta, Mănăstirea Nucet, Mănăstirea Turnu Prahova, Mănăstirea Ghighiu.
+
+### Argeșul voievozilor (https://bisericisimanastiri.ro/pelerinaje/arges-muscel/)
+Mănăstiri ale primilor voievozi. Cotmeana, socotită cea mai veche vatră monahală din Țara Românească, e pomenită din 1388. Corbii de Piatră are o biserică săpată în stâncă. La Negru Vodă, în Câmpulung, e mormântul lui Nicolae Alexandru Basarab și sunt moaștele Sfântului Ioanichie cel Nou de la Muscel. Mai sunt Curtea de Argeș, Robaia, Aninoasa, Ciocanu, Nămăești și Cetățuia.
+Opriri: Mănăstirea Cotmeana, Mănăstirea Ortodoxă „Curtea de Argeș”, Mănăstirea Corbii de Piatră, Mănăstirea Robaia, Mănăstirea Aninoasa, Mănăstirea Ciocanu, Mănăstirea Negru Vodă, Mănăstirea Nămăești, Mănăstirea Cetățuia Negru Vodă.
+
+### Pe Valea Oltului (https://bisericisimanastiri.ro/pelerinaje/valea-oltului/)
+Cozia, ctitoria lui Mircea cel Bătrân (1387–1391), păstrează în biserica mare mormântul voievodului și are hramul Sfânta Treime. Aproape sunt Turnu, Stânișoara, schitul Ostrov, Frasinei și schitul Pahomie, în Defileul Oltului.
+Opriri: Mănăstirea Ortodoxă „Cozia”, Mănăstirea Turnu, Mănăstirea Stânișoara, Schitul Ortodox „Ostrov”, Mănăstirea Frasinei (bărbați), Schitul Pahomie.
+
+### Mehedinți, Dolj și Olt (https://bisericisimanastiri.ro/pelerinaje/mehedinti-dolj/)
+Mănăstiri vechi din sud-vestul țării. Vodița a fost ridicată în 1370–1375 de monahul Nicodim, cu sprijinul voievodului Vladislav I, și e socotită prototipul bisericilor din Țara Românească. Mai sunt Topolnița, Cerneți, Baia de Aramă, Strâmba, Strehaia, Jitianu și Brâncoveni.
+Opriri: Mănăstirea Vodița, Mănăstirea Topolnița, Mănăstirea Cerneți, Mănăstirea Baia de Aramă, Mănăstirea Strâmba, Mănăstirea Strehaia, Mănăstirea Jitianu, Mănăstirea Brâncoveni.
+
+### Mănăstirile Banatului (https://bisericisimanastiri.ro/pelerinaje/banat/)
+De la Timișoara spre mănăstirile Banatului. Partoș e pomenită din 1571; aici s-a retras în 1655–1658 mitropolitul Iosif al Timișoarei, numit Sfântul Iosif cel Nou, ale cărui moaște sunt acum la Catedrala din Timișoara. Hramul mănăstirii e Înălțarea Sfintei Cruci. Mai sunt Cebza, Săraca, Sfântul Ilie, Călugăra și Gornea.
+Opriri: Catedrala Mitropolitană Ortodoxă, Mănăstirea Cebza, Mănăstirea Ortodoxă Partoș, Mănăstirea Săraca, Mănăstirea Sfântul Ilie, Mănăstirea Călugăra, Mănăstirea Gornea.
+
+### Aradul ortodox (https://bisericisimanastiri.ro/pelerinaje/arad/)
+Catedrala „Sfânta Treime” din Arad și mănăstirile din jur. Hodoș-Bodrog, atestată din 1177, e una dintre cele mai vechi vetre monahale din țară și păstrează o icoană a Maicii Domnului cinstită mai ales de 15 august. Pe drum mai sunt Gai, Bizere și Feredeu.
+Opriri: Catedrala „Sfânta Treime” din Arad, Mănăstirea Gai, Mănăstirea Bodrog, Mănăstirea Bizere, Mănăstirea Feredeu.
+
+### Clujul și împrejurimile (https://bisericisimanastiri.ro/pelerinaje/cluj/)
+De la Catedrala Mitropolitană „Adormirea Maicii Domnului” din Cluj-Napoca (1920–1933) spre Feleacu, unde biserica veche (după 1486) amintește de vechiul scaun episcopal legat de Ștefan cel Mare. Traseul continuă spre Ciucea, Bic și mănăstirea Strâmba (1725).
+Opriri: Mănăstirea Feleacu, Catedrala Ortodoxă „Adormirea Maicii Domnului”, Mănăstirea Ciucea, Mănăstirea Bic, Mănăstirea Strâmba.
+
+### Mănăstirile Maramureșului (https://bisericisimanastiri.ro/pelerinaje/maramures-manastiri/)
+Peri (Săpânța) are biserica de lemn socotită cea mai înaltă din lume, de 78 de metri, ridicată în 1998–2003, cu hramul Sfântul Arhanghel Mihail; mănăstirea veche Peri e pomenită din 1391. Mai sunt Bârsana, Cășeiel, Rohița și Lăpuș.
+Opriri: Mănăstirea Săpânța-Peri, Mănăstirea Bârsana, Mănăstirea Cășeiel, Mănăstirea Rohita, Mănăstirea Lăpuș.
+
+### Sibiu, Făgăraș și Brașov (https://bisericisimanastiri.ro/pelerinaje/sibiu-brasov/)
+Catedrala Mitropolitană „Sfânta Treime” din Sibiu, ridicată între 1902 și 1906 după planul Sfintei Sofia din Constantinopol și pictată parțial de Octavian Smigelschi. Traseul trece apoi pe la Sibiel, Turnu Roșu, Cârțișoara, Șinca Nouă, Cuciulata și Cristian.
+Opriri: Mănăstirea Sfânta Treime - Sibiel, Catedrala Mitropolitană Ortodoxă „Sfânta Treime”, Mănăstirea Turnu Rosu, Mănăstirea Cârțișoara, Mănăstirea Șinca Nouă, Schitul Cuciulata, Mănăstirea Sfântul Efrem cel Nou.
+
+### Basarabia: Chișinău și mănăstirile din jur (https://bisericisimanastiri.ro/pelerinaje/basarabia/)
+Lăcașuri ale Mitropoliei Basarabiei din Chișinău și din jur. Biserica „Sfânta Teodora de la Sihla” din Chișinău, proiectată în 1895 de Alexandru Bernardazzi și redeschisă ca catedrală în 1994, e punctul central. Pe drum sunt Găvănoasa, Stoianovca, Ulmu, Șicovăț, Hristoforovca, Mircești și Ciolacu Vechi.
+Opriri: Mănăstirea Găvănoasa, Mănăstirea Eroilor „Înălțarea Domnului” din Stoianovca, Mănăstirea Ulmu „Sfânta Teodora de la Sihla”, Mitropolia Basarabiei, Biserica Ortodoxă Română „Sfânta Cuvioasă Teodora de la Sihla”, Mănăstirea „Sfinții Mucenici Adrian și Natalia”, Mănăstirea Hristoforovca „Sfânta Cuvioasa Parascheva”, Mănăstirea „Sfântul Prooroc Ilie Tesviteanul”, Mănăstirea „Înălțarea Domnului și Acoperământul Maicii Domnului”.
+
+### Germania: München, Landshut, Nürnberg (https://bisericisimanastiri.ro/pelerinaje/germania/)
+Comunitatea românească din sudul Germaniei. Catedrala Mitropolitană „Sfântul Dimitrie” din Nürnberg, sediul Mitropoliei Germaniei, Europei Centrale și de Nord, a fost preluată în 1999 și pictată în frescă de Grigore Popescu-Muscel. Pe traseu sunt Mănăstirea „Sf. Martiri Brâncoveni”, Landshut și capela din München.
+Opriri: Capela Sf. Siluan Atonitul, Mănăstirea „Sfântul Ioan Valahul” (Landshut), Sf. Martiri Brâncoveni, Catedrala Mitropolitană „Sfântul Dimitrie” (Nürnberg).
+
+## Hramuri frecvente (data pe stil nou)
+- Sf. Ierarh Nicolae: pe 6 decembrie; 1.118 de lăcașuri (https://bisericisimanastiri.ro/hramuri/sf-ierarh-nicolae/)
+- Sf. Arhangheli Mihail și Gavriil: pe 8 noiembrie; 979 de lăcașuri (https://bisericisimanastiri.ro/hramuri/sf-arhangheli-mihail-si-gavriil/)
+- Adormirea Maicii Domnului: pe 15 august; 858 de lăcașuri (https://bisericisimanastiri.ro/hramuri/adormirea-maicii-domnului/)
+- Sf. Mare Mucenic Gheorghe: pe 23 aprilie; 479 de lăcașuri (https://bisericisimanastiri.ro/hramuri/sf-mare-mucenic-gheorghe/)
+- Sf. Mare Mucenic Dimitrie: pe 26 octombrie; 406 de lăcașuri (https://bisericisimanastiri.ro/hramuri/sf-mare-mucenic-dimitrie/)
+- Sf. Cuvioasă Parascheva: pe 14 octombrie; 390 de lăcașuri (https://bisericisimanastiri.ro/hramuri/sf-cuvioasa-parascheva/)
+- Sf. Împărați Constantin și Elena: pe 21 mai; 368 de lăcașuri (https://bisericisimanastiri.ro/hramuri/sf-imparati-constantin-si-elena/)
+- Nașterea Maicii Domnului: pe 8 septembrie; 313 de lăcașuri (https://bisericisimanastiri.ro/hramuri/nasterea-maicii-domnului/)
+- Sfânta Treime: lunea Rusaliilor; 281 de lăcașuri (https://bisericisimanastiri.ro/hramuri/sfanta-treime/)
+- Sf. Apostoli Petru și Pavel: pe 29 iunie; 238 de lăcașuri (https://bisericisimanastiri.ro/hramuri/sf-apostoli-petru-si-pavel/)
+
+## Județe
+- Alba: 452 de lăcașuri, 34 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-alba/)
+- Arad: 253 de lăcașuri, 8 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-arad/)
+- Argeș: 403 de lăcașuri, 30 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-arges/)
+- Bacău: 486 de lăcașuri, 34 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-bacau/)
+- Bihor: 405 de lăcașuri, 9 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-bihor/)
+- Bistrița-Năsăud: 193 de lăcașuri, 14 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-bistrita-nasaud/)
+- Botoșani: 493 de lăcașuri, 23 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-botosani/)
+- Brăila: 161 de lăcașuri, 3 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-braila/)
+- Brașov: 276 de lăcașuri, 22 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-brasov/)
+- București: 304 de lăcașuri, 14 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-bucuresti/)
+- Buzău: 388 de lăcașuri, 14 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-buzau/)
+- Călărași: 215 de lăcașuri, 7 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-calarasi/)
+- Caraș-Severin: 249 de lăcașuri, 17 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-caras-severin/)
+- Cluj: 521 de lăcașuri, 20 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-cluj/)
+- Constanța: 324 de lăcașuri, 38 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-constanta/)
+- Covasna: 82 de lăcașuri, 4 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-covasna/)
+- Dâmbovița: 241 de lăcașuri, 13 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-dambovita/)
+- Dolj: 301 de lăcașuri, 10 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-dolj/)
+- Galați: 286 de lăcașuri, 7 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-galati/)
+- Giurgiu: 169 de lăcașuri, 12 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-giurgiu/)
+- Gorj: 244 de lăcașuri, 18 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-gorj/)
+- Harghita: 103 de lăcașuri, 6 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-harghita/)
+- Hunedoara: 462 de lăcașuri, 20 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-hunedoara/)
+- Ialomița: 209 de lăcașuri, 10 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-ialomita/)
+- Iași: 664 de lăcașuri, 40 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-iasi/)
+- Ilfov: 184 de lăcașuri, 10 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-ilfov/)
+- Maramureș: 344 de lăcașuri, 24 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-maramures/)
+- Mehedinți: 229 de lăcașuri, 13 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-mehedinti/)
+- Mureș: 371 de lăcașuri, 11 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-mures/)
+- Neamț: 474 de lăcașuri, 62 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-neamt/)
+- Olt: 378 de lăcașuri, 8 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-olt/)
+- Prahova: 365 de lăcașuri, 26 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-prahova/)
+- Sălaj: 280 de lăcașuri, 5 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-salaj/)
+- Satu Mare: 235 de lăcașuri, 9 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-satu-mare/)
+- Sibiu: 316 de lăcașuri, 16 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-sibiu/)
+- Suceava: 346 de lăcașuri, 64 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-suceava/)
+- Teleorman: 189 de lăcașuri, 16 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-teleorman/)
+- Timiș: 352 de lăcașuri, 12 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-timis/)
+- Tulcea: 152 de lăcașuri, 22 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-tulcea/)
+- Vâlcea: 592 de lăcașuri, 47 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-valcea/)
+- Vaslui: 137 de lăcașuri, 18 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-vaslui/)
+- Vrancea: 354 de lăcașuri, 25 mănăstiri și schituri (https://bisericisimanastiri.ro/lacasuri/ro-vrancea/)
+
+## Calendar
+Paștele ortodox: 2026: 12 aprilie 2026, 2027: 2 mai 2027, 2028: 16 aprilie 2028. Calendarul zilnic: https://bisericisimanastiri.ro/calendar/
